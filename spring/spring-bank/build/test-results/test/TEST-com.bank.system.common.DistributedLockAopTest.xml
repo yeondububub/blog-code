@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.bank.system.common.DistributedLockAopTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-16T13:44:32.738Z" hostname="MacBook" time="1.23">
+  <properties/>
+  <testcase name="동일한 prefix(ORDER)를 지정한 서로 다른 메서드는 동일한 리소스 락 키(LOCK:ORDER:orderId)를 공유한다" classname="com.bank.system.common.DistributedLockAopTest" time="0.253"/>
+  <testcase name="락 획득에 실패하면 LockAcquisitionException을 던진다" classname="com.bank.system.common.DistributedLockAopTest" time="0.005"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[WARNING: A Java agent has been loaded dynamically (/Users/ydbb/.gradle/caches/modules-2/files-2.1/net.bytebuddy/byte-buddy-agent/1.15.11/a38b16385e867f59a641330f0362ebe742788ed8/byte-buddy-agent-1.15.11.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+]]></system-err>
+</testsuite>
