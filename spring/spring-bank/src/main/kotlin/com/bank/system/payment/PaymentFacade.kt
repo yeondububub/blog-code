@@ -9,6 +9,11 @@ class PaymentFacade(
     private val pgPort: PgPort
 ) {
 
+    fun getPayment(orderId: String): Payment {
+        return paymentTransactionService.findByOrderId(orderId)
+            ?: throw IllegalArgumentException("결제 내역을 찾을 수 없습니다. orderId=$orderId")
+    }
+
     @DistributedLock(prefix = "ORDER", key = "#orderId")
     fun approvePayment(
         orderId: String,

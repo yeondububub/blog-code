@@ -62,7 +62,7 @@
 </td>
 <td>
 <div class="infoBox duration">
-<div class="counter">2.491s</div>
+<div class="counter">3.425s</div>
 <p>duration</p>
 </div>
 </td>
@@ -99,7 +99,7 @@
 <td>1</td>
 <td>0</td>
 <td>0</td>
-<td>0.913s</td>
+<td>0.880s</td>
 <td class="success">100%</td>
 </tr>
 </table>
@@ -108,8 +108,8 @@
 <div class="tab">
 <h2>standard output</h2>
 <span class="code">
-<pre id="root-0-test-stdout-com.bank.system.common.DistributedLockConcurrencyTest">22:44:34.006 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.bank.system.common.DistributedLockConcurrencyTest]: DistributedLockConcurrencyTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-22:44:34.065 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.bank.system.SpringBankApplication for test class com.bank.system.common.DistributedLockConcurrencyTest
+<pre id="root-0-test-stdout-com.bank.system.common.DistributedLockConcurrencyTest">12:17:35.009 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.bank.system.common.DistributedLockConcurrencyTest]: DistributedLockConcurrencyTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+12:17:35.093 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.bank.system.SpringBankApplication for test class com.bank.system.common.DistributedLockConcurrencyTest
 
   .   ____          _            __ _ _
  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
@@ -120,16 +120,37 @@
 
  :: Spring Boot ::                (v3.4.5)
 
-2026-12-16T22:44:34.292+09:00  INFO 32465 --- [spring-bank] [    Test worker] c.b.s.c.DistributedLockConcurrencyTest   : Starting DistributedLockConcurrencyTest using Java 21.0.5 with PID 32465 (started by ydbb in /Users/ydbb/Documents/blog-code/spring/spring-bank)
-2026-12-16T22:44:34.294+09:00  INFO 32465 --- [spring-bank] [    Test worker] c.b.s.c.DistributedLockConcurrencyTest   : No active profile set, falling back to 1 default profile: &quot;default&quot;
-2026-12-16T22:44:34.609+09:00  INFO 32465 --- [spring-bank] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
-2026-12-16T22:44:34.611+09:00  INFO 32465 --- [spring-bank] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
-2026-12-16T22:44:34.628+09:00  INFO 32465 --- [spring-bank] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 8 ms. Found 0 Redis repository interfaces.
-2026-12-16T22:44:34.750+09:00  INFO 32465 --- [spring-bank] [    Test worker] org.redisson.Version                     : Redisson 3.45.1
-2026-12-16T22:44:34.820+09:00  WARN 32465 --- [spring-bank] [    Test worker] i.n.r.d.DnsServerAddressStreamProviders  : Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'
-2026-12-16T22:44:34.929+09:00  INFO 32465 --- [spring-bank] [isson-netty-1-5] o.redisson.connection.ConnectionsHolder  : 1 connections initialized for localhost/127.0.0.1:6379
-2026-12-16T22:44:34.965+09:00  INFO 32465 --- [spring-bank] [sson-netty-1-20] o.redisson.connection.ConnectionsHolder  : 24 connections initialized for localhost/127.0.0.1:6379
-2026-12-16T22:44:35.541+09:00  INFO 32465 --- [spring-bank] [    Test worker] c.b.s.c.DistributedLockConcurrencyTest   : Started DistributedLockConcurrencyTest in 1.394 seconds (process running for 3.179)
+2026-12-18T12:17:35.325+09:00  INFO 33661 --- [spring-bank] [    Test worker] c.b.s.c.DistributedLockConcurrencyTest   : Starting DistributedLockConcurrencyTest using Java 21.0.5 with PID 33661 (started by ydbb in /Users/ydbb/Documents/blog-code/spring/spring-bank)
+2026-12-18T12:17:35.326+09:00  INFO 33661 --- [spring-bank] [    Test worker] c.b.s.c.DistributedLockConcurrencyTest   : No active profile set, falling back to 1 default profile: &quot;default&quot;
+2026-12-18T12:17:35.666+09:00  INFO 33661 --- [spring-bank] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-18T12:17:35.667+09:00  INFO 33661 --- [spring-bank] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-18T12:17:35.801+09:00  INFO 33661 --- [spring-bank] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 128 ms. Found 1 JPA repository interface.
+2026-12-18T12:17:35.813+09:00  INFO 33661 --- [spring-bank] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-18T12:17:35.813+09:00  INFO 33661 --- [spring-bank] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-18T12:17:35.822+09:00  INFO 33661 --- [spring-bank] [    Test worker] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.bank.system.payment.PaymentRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-12-18T12:17:35.822+09:00  INFO 33661 --- [spring-bank] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 3 ms. Found 0 Redis repository interfaces.
+2026-12-18T12:17:36.027+09:00  INFO 33661 --- [spring-bank] [    Test worker] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-18T12:17:36.066+09:00  INFO 33661 --- [spring-bank] [    Test worker] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.13.Final
+2026-12-18T12:17:36.084+09:00  INFO 33661 --- [spring-bank] [    Test worker] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-18T12:17:36.154+09:00  INFO 33661 --- [spring-bank] [    Test worker] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-18T12:17:36.170+09:00  INFO 33661 --- [spring-bank] [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-18T12:17:36.270+09:00  INFO 33661 --- [spring-bank] [    Test worker] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:bank user=SA
+2026-12-18T12:17:36.271+09:00  INFO 33661 --- [spring-bank] [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-18T12:17:36.304+09:00  INFO 33661 --- [spring-bank] [    Test worker] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-18T12:17:36.647+09:00  INFO 33661 --- [spring-bank] [    Test worker] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-18T12:17:36.662+09:00  INFO 33661 --- [spring-bank] [    Test worker] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-18T12:17:36.823+09:00  INFO 33661 --- [spring-bank] [    Test worker] org.redisson.Version                     : Redisson 3.45.1
+2026-12-18T12:17:36.901+09:00  WARN 33661 --- [spring-bank] [    Test worker] i.n.r.d.DnsServerAddressStreamProviders  : Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'
+2026-12-18T12:17:37.016+09:00  INFO 33661 --- [spring-bank] [isson-netty-1-5] o.redisson.connection.ConnectionsHolder  : 1 connections initialized for localhost/127.0.0.1:6379
+2026-12-18T12:17:37.052+09:00  INFO 33661 --- [spring-bank] [sson-netty-1-20] o.redisson.connection.ConnectionsHolder  : 24 connections initialized for localhost/127.0.0.1:6379
+2026-12-18T12:17:37.507+09:00  INFO 33661 --- [spring-bank] [    Test worker] c.b.s.c.DistributedLockConcurrencyTest   : Started DistributedLockConcurrencyTest in 2.329 seconds (process running for 4.201)
 </pre>
 <button class="clipboard-copy-btn" aria-label="Copy to clipboard" data-copy-element-id="root-0-test-stdout-com.bank.system.common.DistributedLockConcurrencyTest">Copy</button>
 </span>
@@ -144,7 +165,7 @@
 <input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
 </label>
 </div>Generated by 
-<a href="https://www.gradle.org">Gradle 9.5.1</a> at Dec 16, 2026, 10:44:38 PM</p>
+<a href="https://www.gradle.org">Gradle 9.5.1</a> at Dec 18, 2026, 12:17:40 PM</p>
 </div>
 </div>
 </body>

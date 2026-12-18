@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.bank.system.common.IdempotencyConcurrencyTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-18T03:17:40.293Z" hostname="MacBook" time="0.071">
+  <properties/>
+  <testcase name="동일 Idempotency-Key로 동시 요청 100건이 들어와도 비즈니스 로직은 정확히 1회만 실행된다" classname="com.bank.system.common.IdempotencyConcurrencyTest" time="0.061"/>
+  <testcase name="비즈니스 로직에서 예외가 발생하면 Redis 키가 삭제되어 동일 키로 재시도할 수 있다" classname="com.bank.system.common.IdempotencyConcurrencyTest" time="0.006"/>
+  <system-out><![CDATA[2026-12-18T12:17:40.294+09:00  INFO 33661 --- [spring-bank] [    Test worker] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.bank.system.common.IdempotencyConcurrencyTest]: IdempotencyConcurrencyTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-18T12:17:40.295+09:00  INFO 33661 --- [spring-bank] [    Test worker] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.bank.system.SpringBankApplication for test class com.bank.system.common.IdempotencyConcurrencyTest
+=== Idempotency Concurrency Test Result ===
+With @Idempotent -> executedCount=1 (expected=1), success=1, rejected=99, unexpectedError=0, status=DONE, elapsed=55ms
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

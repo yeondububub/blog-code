@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.bank.system.common.DistributedLockTransactionOrderTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-18T03:17:39.925Z" hostname="MacBook" time="0.324">
+  <properties/>
+  <testcase name="@Order(HIGHEST_PRECEDENCE + 1) 덕분에 트랜잭션 커밋(afterCommit) 시점까지 락을 유지하고 커밋 완료 후 해제한다" classname="com.bank.system.common.DistributedLockTransactionOrderTest" time="0.085"/>
+  <testcase name="@DistributedLock과 @Transactional을 함께 적용하면 H2 DB 동시 갱신 100건이 유실 없이 커밋된다" classname="com.bank.system.common.DistributedLockTransactionOrderTest" time="0.215"/>
+  <testcase name="PaymentFacade의 approvePayment와 cancelPayment가 DB 트랜잭션을 거쳐 상태를 정상 전이한다" classname="com.bank.system.common.DistributedLockTransactionOrderTest" time="0.014"/>
+  <system-out><![CDATA[2026-12-18T12:17:39.927+09:00  INFO 33661 --- [spring-bank] [    Test worker] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.bank.system.common.DistributedLockTransactionOrderTest]: DistributedLockTransactionOrderTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-18T12:17:39.928+09:00  INFO 33661 --- [spring-bank] [    Test worker] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.bank.system.SpringBankApplication for test class com.bank.system.common.DistributedLockTransactionOrderTest
+=== Lock + Transaction Order Result ===
+txActiveInsideMethod=true, lockHeldAtAfterCommit=true, lockStillLockedAfterReturn=false, attemptCount=1
+=== DB Concurrency Test Result (H2 + @Transactional + @DistributedLock) ===
+attemptCount=100 (expected=100), elapsed=209ms
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

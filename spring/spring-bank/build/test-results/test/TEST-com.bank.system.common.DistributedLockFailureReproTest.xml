@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.bank.system.common.DistributedLockFailureReproTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-16T13:44:36.464Z" hostname="MacBook" time="1.525">
+<testsuite name="com.bank.system.common.DistributedLockFailureReproTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-18T03:17:38.401Z" hostname="MacBook" time="1.522">
   <properties/>
-  <testcase name="leaseTime(1초)을 초과한 뒤 isHeldByCurrentThread 확인 없이 unlock하면 IllegalMonitorStateException이 발생한다" classname="com.bank.system.common.DistributedLockFailureReproTest" time="1.52"/>
-  <system-out><![CDATA[2026-12-16T22:44:36.466+09:00  INFO 32465 --- [spring-bank] [    Test worker] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.bank.system.common.DistributedLockFailureReproTest]: DistributedLockFailureReproTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-2026-12-16T22:44:36.467+09:00  INFO 32465 --- [spring-bank] [    Test worker] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.bank.system.SpringBankApplication for test class com.bank.system.common.DistributedLockFailureReproTest
+  <testcase name="leaseTime(1초)을 초과한 뒤 isHeldByCurrentThread 확인 없이 unlock하면 IllegalMonitorStateException이 발생한다" classname="com.bank.system.common.DistributedLockFailureReproTest" time="1.517"/>
+  <system-out><![CDATA[2026-12-18T12:17:38.402+09:00  INFO 33661 --- [spring-bank] [    Test worker] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.bank.system.common.DistributedLockFailureReproTest]: DistributedLockFailureReproTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-18T12:17:38.403+09:00  INFO 33661 --- [spring-bank] [    Test worker] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.bank.system.SpringBankApplication for test class com.bank.system.common.DistributedLockFailureReproTest
 === IllegalMonitorStateException Stack Trace ===
 	at org.redisson.RedissonBaseLock.lambda$unlockAsync0$2(RedissonBaseLock.java:172)
 	at java.base/java.util.concurrent.CompletableFuture.uniHandle(CompletableFuture.java:934)
@@ -13,7 +13,7 @@
 	at org.redisson.command.RedisExecutor.handleSuccess(RedisExecutor.java:677)
 	at org.redisson.command.RedisExecutor.handleResult(RedisExecutor.java:653)
 	at org.redisson.command.RedisExecutor.checkAttemptPromise(RedisExecutor.java:630)
-Exception: java.lang.IllegalMonitorStateException: attempt to unlock lock, not locked by current thread by node id: 0c71b889-0ab8-4898-8ff8-addf430c932b thread-id: 1
+Exception: java.lang.IllegalMonitorStateException: attempt to unlock lock, not locked by current thread by node id: 2d10cf9f-62df-4df7-91b0-1eeb399a8180 thread-id: 1
 ]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>
